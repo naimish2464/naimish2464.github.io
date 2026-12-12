@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   /* Typography */
   --font-sans: Inter, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -61,7 +63,7 @@
   --shadow-medium: 0 14px 42px rgba(6, 11, 25, 0.3);
   --shadow-focus: 0 0 0 3px rgba(34, 211, 238, 0.3);
 
-  /* Fixed navbar height (matches h-16) — used for section scroll offset */
+  /* Fixed navbar height (matches h-16) - used for section scroll offset */
   --header-offset: 4rem;
 
   font-synthesis: none;
@@ -94,7 +96,7 @@ body {
   line-height: 1.5;
 }
 
-/* Particle layer must never capture clicks — UI stays interactive */
+/* Particle layer must never capture clicks - UI stays interactive */
 .portfolio-particles,
 .portfolio-particles canvas,
 #portfolio-particles,
@@ -123,7 +125,7 @@ a:not([class]) {
   text-decoration: none;
 }
 
-/* Section anchors only — match fixed navbar height (h-16 / --header-offset) */
+/* Section anchors only - match fixed navbar height (h-16 / --header-offset) */
 main > section[id] {
   scroll-margin-top: var(--header-offset);
 }
@@ -318,7 +320,7 @@ button.btn-primary:disabled {
   background: rgba(139, 92, 246, 0.12);
 }
 
-/* ── Hero (portfolio composition — no cards) ── */
+/* ── Hero (portfolio composition - no cards) ── */
 .hero-reveal {
   opacity: 0;
   transform: translateY(14px);
@@ -512,7 +514,7 @@ button.btn-primary:disabled {
   box-shadow: var(--shadow-medium);
 }
 
-/* ── Services — editorial numbered list (no cards) ── */
+/* ── Services - editorial numbered list (no cards) ── */
 .services-layout {
   display: grid;
   gap: clamp(2.5rem, 5vw, 4rem);
@@ -771,7 +773,18 @@ button.btn-primary:disabled {
   color: #ffffff;
 }
 
-/* About timeline year badge — glass / minimal accent */
+/* About timeline year badge - glass / minimal accent */
+.timeline-connector {
+  display: block;
+  width: 2px;
+  flex: 1 1 auto;
+  min-height: 1.75rem;
+  margin-block: 0.4rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #22d3ee, #c084fc);
+  pointer-events: none;
+}
+
 .timeline-year {
   position: relative;
   z-index: 1;
@@ -779,14 +792,16 @@ button.btn-primary:disabled {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: 3rem;
-  height: 3rem;
+  width: 3.5rem;
+  height: 3.5rem;
   border-radius: 999px;
-  font-size: var(--text-small);
+  font-size: 0.75rem;
   font-weight: var(--font-weight-semibold);
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
   color: var(--accent-primary);
-  background:
+  background-color: #05070b;
+  background-image:
     linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
   border: 1px solid rgba(34, 211, 238, 0.35);
   box-shadow:
@@ -825,7 +840,7 @@ button.btn-primary:disabled {
   }
 }
 
-/* Infinite marquee — typographic ticker (no chips / cards / pills) */
+/* Infinite marquee - typographic ticker (no chips / cards / pills) */
 .marquee-section {
   position: relative;
   overflow: hidden;

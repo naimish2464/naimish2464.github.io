@@ -12,7 +12,6 @@ export interface InquiryPayload {
   form_source: FormSource;
   full_name?: string;
   email: string;
-  phone?: string;
   company_name?: string;
   service?: string;
   budget_range?: string;
@@ -28,4 +27,5 @@ export interface InquiryPayload {
 export interface InquirySubmitResult {
   success: boolean;
   id?: string;
+  method?: 'api' | 'mailto';
 }

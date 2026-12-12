@@ -5,7 +5,7 @@ export const profile = {
   experienceYears: '4+',
   email: 'contact.nymiss@gmail.com',
   github: 'https://github.com/naimish2464',
-  linkedin: 'https://www.linkedin.com/in/nymiss',
+  linkedin: 'https://www.linkedin.com/in/naimish07/',
   avatarUrl: avatarImage,
 } as const;
 

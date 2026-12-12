@@ -6,7 +6,7 @@ interface TurnstileWidgetProps {
   onExpire?: () => void;
 }
 
-const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY;
+const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim();
 
 export function TurnstileWidget({ onTokenChange, onExpire }: TurnstileWidgetProps) {
   const turnstileRef = useRef<TurnstileInstance>(null);
@@ -37,5 +37,5 @@ export function TurnstileWidget({ onTokenChange, onExpire }: TurnstileWidgetProp
 }
 
 export function isTurnstileRequired(): boolean {
-  return Boolean(import.meta.env.VITE_TURNSTILE_SITE_KEY);
+  return Boolean(import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim());
 }

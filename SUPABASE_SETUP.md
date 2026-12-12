@@ -98,7 +98,7 @@ Redeploy after adding variables.
 | `form_source` | text | `contact` or `consultation` |
 | `full_name` | text | |
 | `email` | text | Required |
-| `phone` | text | WhatsApp number (consultation) |
+| `phone` | text | Unused. Forms do not collect a phone number. |
 | `company_name` | text | Optional |
 | `service` | text | Consultation only |
 | `budget_range` | text | |

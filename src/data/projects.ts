@@ -11,12 +11,12 @@ export const staticProjects: Project[] = [
   {
     id: 'yourbestrecruiter',
     slug: 'yourbestrecruiter-ai-recruitment-platform',
-    title: 'YourBestRecruiter.AI — AI Recruitment Platform',
+    title: 'YourBestRecruiter.AI - AI Recruitment Platform',
     type: 'AI-powered Recruitment Platform',
     description:
       'Hiring teams were drowning in resumes and manual screening. I helped build an AI recruitment platform that creates jobs, ranks candidates with semantic search, and schedules interviews from one dashboard.',
     summary:
-      'YourBestRecruiter.AI is an AI recruitment product for teams that need faster, fairer hiring. It covers job creation through shortlist — semantic CV search, intelligent ranking, analytics, and interview scheduling — so recruiters spend less time sorting and more time talking to the right people.',
+      'YourBestRecruiter.AI is an AI recruitment product for teams that need faster, fairer hiring. It covers job creation through shortlist - semantic CV search, intelligent ranking, analytics, and interview scheduling - so recruiters spend less time sorting and more time talking to the right people.',
     metaDescription:
       'AI recruitment platform with semantic CV search, candidate ranking, analytics, and interview scheduling for faster, clearer hiring decisions.',
     ogDescription:
@@ -50,7 +50,7 @@ export const staticProjects: Project[] = [
   {
     id: 'shiptime',
     slug: 'shiptime-shipping-logistics-platform',
-    title: 'ShipTime — Shipping Rate Comparison & Logistics Platform',
+    title: 'ShipTime - Shipping Rate Comparison & Logistics Platform',
     type: 'Shipping & Logistics Platform',
     description:
       'Ecommerce sellers needed one place to compare carriers instead of juggling portals. ShipTime compares rates across 25+ couriers, prints labels, tracks parcels, and handles returns in a single logistics workflow.',
@@ -89,7 +89,7 @@ export const staticProjects: Project[] = [
   {
     id: 'crescofy',
     slug: 'crescofy-ai-crm-erp-platform',
-    title: 'Crescofy — AI CRM, ERP & Production Planning',
+    title: 'Crescofy - AI CRM, ERP & Production Planning',
     type: 'AI-powered CRM + ERP + Production Planning',
     description:
       'Wholesale and production teams were running CRM, inventory, and planning in separate tools. Crescofy unifies sales, ecommerce, stock, and production planning with forecasting that helps leaders plan demand instead of guessing.',
@@ -128,7 +128,7 @@ export const staticProjects: Project[] = [
   {
     id: 'mundoprints',
     slug: 'mundo-prints-custom-printing-ecommerce',
-    title: 'Mundo Prints — Custom Printing Ecommerce Website',
+    title: 'Mundo Prints - Custom Printing Ecommerce Website',
     type: 'Custom Printing & Ecommerce Platform',
     description:
       'A print shop needed an online catalog that made custom orders easy to place. Mundo Prints is a responsive ecommerce site with product categories, ordering flow, and enquiry forms built for mobile shoppers.',
@@ -139,7 +139,7 @@ export const staticProjects: Project[] = [
     ogDescription:
       'Mundo Prints: a responsive ecommerce website for custom printing services, catalogs, and customer enquiries.',
     twitterDescription:
-      'Ecommerce website for custom printing — product catalog, order flow, and mobile-friendly enquiry forms.',
+      'Ecommerce website for custom printing - product catalog, order flow, and mobile-friendly enquiry forms.',
     keywords: [
       'ecommerce website development',
       'custom printing website',
@@ -167,7 +167,7 @@ export const staticProjects: Project[] = [
   {
     id: 'yourbestcandidate',
     slug: 'yourbestcandidate-ai-candidate-screening',
-    title: 'YourBestCandidate.AI — AI Candidate Screening',
+    title: 'YourBestCandidate.AI - AI Candidate Screening',
     type: 'AI Candidate Screening Platform',
     description:
       'Recruiters needed faster shortlists without missing strong applicants buried in PDFs. This AI screening product parses resumes, runs semantic search, and ranks candidates so hiring managers see the best fits first.',
@@ -206,7 +206,7 @@ export const staticProjects: Project[] = [
   {
     id: 'blockandmortar',
     slug: 'block-and-mortar-ai-construction-planning',
-    title: 'Block & Mortar AI — Construction Planning & Cost Estimation',
+    title: 'Block & Mortar AI - Construction Planning & Cost Estimation',
     type: 'AI Construction Planning & Estimation Platform',
     description:
       'Architects and builders often lose hours to spreadsheets for square footage, materials, and BOQs. Block & Mortar AI helps plan layouts, estimate costs, and generate quantity breakdowns with AI-assisted design adjustments.',

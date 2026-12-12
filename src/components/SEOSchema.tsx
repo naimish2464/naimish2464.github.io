@@ -95,7 +95,7 @@ const SEOSchema = () => {
         {
           '@type': 'ProfessionalService',
           '@id': `${siteUrl}/#service`,
-          name: `${profile.name} — Freelance Development Services`,
+          name: `${profile.name} - Freelance Development Services`,
           description: siteMeta.description,
           url: siteUrl,
           image: imageUrl,

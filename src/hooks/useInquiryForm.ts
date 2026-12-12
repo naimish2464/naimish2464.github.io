@@ -1,7 +1,7 @@
 import { useCallback, useState } from 'react';
 import { getUtmParams } from '../lib/utm';
 import { submitInquiry } from '../lib/submitInquiry';
-import type { FormSource, InquiryPayload } from '../types/inquiry';
+import type { FormSource, InquiryPayload, InquirySubmitResult } from '../types/inquiry';
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -15,6 +15,11 @@ export function useInquiryForm({ formSource, onSuccess }: UseInquiryFormOptions)
   const [errorMessage, setErrorMessage] = useState('');
 
   const reset = useCallback(() => {
+    setStatus('idle');
+    setErrorMessage('');
+  }, []);
+
+  const clearFeedback = useCallback(() => {
     setStatus('idle');
     setErrorMessage('');
   }, []);
@@ -33,14 +38,14 @@ export function useInquiryForm({ formSource, onSuccess }: UseInquiryFormOptions)
         setStatus('success');
         formElement.reset();
         onSuccess?.();
-        return;
+        return { success: true, method: 'api' } satisfies InquirySubmitResult;
       }
 
       setStatus('submitting');
       setErrorMessage('');
 
       try {
-        await submitInquiry({
+        const result = await submitInquiry({
           form_source: formSource,
           ...fields,
           ...getUtmParams(),
@@ -49,6 +54,7 @@ export function useInquiryForm({ formSource, onSuccess }: UseInquiryFormOptions)
         setStatus('success');
         formElement.reset();
         onSuccess?.();
+        return result;
       } catch (error) {
         setStatus('error');
         setErrorMessage(
@@ -66,5 +72,6 @@ export function useInquiryForm({ formSource, onSuccess }: UseInquiryFormOptions)
     isSuccess: status === 'success',
     handleSubmit,
     reset,
+    clearFeedback,
   };
 }

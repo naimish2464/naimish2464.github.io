@@ -345,13 +345,17 @@ const HomePage = () => {
                 </div>
 
                 <div className="relative" aria-label="Career timeline">
-                  <div className="absolute left-6 top-0 bottom-0 w-0.5 bg-gradient-to-b from-cyan-400 to-purple-400" aria-hidden="true"></div>
-                  {aboutContent.timeline.map((item) => (
-                    <div key={item.year} className="relative flex items-center space-x-6 pb-8">
-                      <div className="timeline-year" aria-hidden="true">
-                        {item.year.slice(-2)}
+                  {aboutContent.timeline.map((item, index) => (
+                    <div key={item.year} className="relative flex items-start gap-6">
+                      <div className="flex w-14 shrink-0 flex-col items-center self-stretch">
+                        <div className="timeline-year" aria-hidden="true">
+                          {item.year}
+                        </div>
+                        {index < aboutContent.timeline.length - 1 && (
+                          <div className="timeline-connector" aria-hidden="true"></div>
+                        )}
                       </div>
-                      <div>
+                      <div className={index < aboutContent.timeline.length - 1 ? 'pb-8' : ''}>
                         <p className="text-xs uppercase tracking-wider text-slate-400 mb-1">{item.period}</p>
                         <h3 className="font-semibold text-white">{item.title}</h3>
                         <p className="text-cyan-400 text-sm">{item.company}</p>
@@ -752,7 +756,7 @@ const HomePage = () => {
 
           <div className="text-center mt-6">
             <p className="text-sm text-gray-400">
-              Built by {profile.name} — full stack developer & AI engineer
+              Built by {profile.name} - full stack developer & AI engineer
             </p>
           </div>
         </div>

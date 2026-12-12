@@ -26,9 +26,9 @@ export const aboutContent = {
   h2Line1: 'Full Stack Developer',
   h2Line2: '& AI Automation Specialist',
   intro:
-    'I am a full stack developer with 4+ years of experience shipping web apps, APIs, and AI-assisted workflows. That experience includes freelance software development and professional product work. Most of my work sits at the intersection of React, Python (Django/FastAPI), and practical LLM tooling — the kind that solves a real business problem, not a demo.',
+    'I am a full stack developer with 4+ years of experience shipping web apps, APIs, and AI-assisted workflows. That experience includes freelance software development and professional product work. Most of my work sits at the intersection of React, Python (Django/FastAPI), and practical LLM tooling - the kind that solves a real business problem, not a demo.',
   body:
-    'If you need a Django developer for a SaaS backend, a React developer for a customer-facing product, or an AI engineer to automate hiring, ops, or support — that is the work I take on. I stay involved from architecture through deployment so you get something maintainable, not a hand-off surprise.',
+    'If you need a Django developer for a SaaS backend, a React developer for a customer-facing product, or an AI engineer to automate hiring, ops, or support - that is the work I take on. I stay involved from architecture through deployment so you get something maintainable, not a hand-off surprise.',
   skills: [
     'Full stack web development (React, Python, Node)',
     'API design, FastAPI/Django backends & integrations',
@@ -38,28 +38,28 @@ export const aboutContent = {
     'Cloud deployment, monitoring & ongoing maintenance',
   ],
   timeline: [
-    { year: '2025', period: '2025 – Present', title: 'AI Engineer & Automation Specialist', company: 'Freelance — AI products & SaaS' },
-    { year: '2024', period: '2024', title: 'Full Stack Developer', company: 'Professional — tech startup, product & platform' },
-    { year: '2022', period: '2022 – 2023', title: 'Full Stack Developer', company: 'Freelance — web apps, APIs & client projects' },
+    { year: '2025', period: '2025 - Present', title: 'AI Engineer & Automation Specialist', company: 'Freelance - AI products & SaaS' },
+    { year: '2024', period: '2024', title: 'Full Stack Developer', company: 'Professional - tech startup, product & platform' },
+    { year: '2022', period: '2022 - 2023', title: 'Full Stack Developer', company: 'Freelance - web apps, APIs & client projects' },
   ],
 } as const;
 
 export const techStackContent = {
   h2: 'Tools I Use as a Full Stack & AI Developer',
   intro:
-    'A focused stack for web development, SaaS backends, cloud deployment, and AI solutions — chosen for reliability in production, not novelty.',
+    'A focused stack for web development, SaaS backends, cloud deployment, and AI solutions - chosen for reliability in production, not novelty.',
 } as const;
 
 export const servicesContent = {
   h2: 'Web Development, SaaS & AI Automation Services',
   intro:
-    'Clear scopes for founders and teams who need a website, a web app, or automation that actually reduces manual work. Pick what fits your stage — we can refine the plan on a free call.',
+    'Clear scopes for founders and teams who need a website, a web app, or automation that actually reduces manual work. Pick what fits your stage - we can refine the plan on a free call.',
   items: [
     {
       icon: 'ri-layout-4-line',
       title: 'Business Websites',
       outcome:
-        'A fast, mobile-friendly site that explains what you do and turns visitors into inquiries — built with solid frontend development and SEO basics in place.',
+        'A fast, mobile-friendly site that explains what you do and turns visitors into inquiries - built with solid frontend development and SEO basics in place.',
       forWho: 'Founders, local businesses, and service brands that need a trustworthy web presence without a bloated CMS.',
     },
     {
@@ -73,7 +73,7 @@ export const servicesContent = {
       icon: 'ri-robot-line',
       title: 'AI Automation & LLM Solutions',
       outcome:
-        'Practical AI solutions — screening pipelines, chat assistants, document workflows — wired into your stack with LangChain, APIs, and clear human oversight.',
+        'Practical AI solutions - screening pipelines, chat assistants, document workflows - wired into your stack with LangChain, APIs, and clear human oversight.',
       forWho: 'Businesses drowning in repetitive support, hiring, or ops work that a well-scoped AI workflow can take on.',
     },
     {
@@ -89,14 +89,14 @@ export const servicesContent = {
 export const projectsContent = {
   h2: 'Featured Projects & Case Studies',
   intro:
-    'Selected work across AI recruitment, logistics APIs, SaaS platforms, and ecommerce — each built to solve a concrete business problem.',
+    'Selected work across AI recruitment, logistics APIs, SaaS platforms, and ecommerce - each built to solve a concrete business problem.',
 } as const;
 
 export const consultationContent = {
   eyebrow: 'Free consultation',
   h2: 'Book a Free Strategy Call',
   intro:
-    'Tell me what you are building. I will help you shape the technical approach, timeline, and budget — no sales script, no obligation.',
+    'Tell me what you are building. I will help you shape the technical approach, timeline, and budget - no sales script, no obligation.',
   bullets: [
     '30-minute discovery call',
     'Honest scope and next-step guidance',
@@ -108,7 +108,7 @@ export const contactContent = {
   h2Line1: "Let's talk about your project",
   h2Line2: 'Web apps, APIs, or AI automation',
   intro:
-    'Whether you need a full stack developer for a new product, a Python developer for backend work, or an AI engineer for automation — send a note. I work remotely with clients worldwide.',
+    'Whether you need a full stack developer for a new product, a Python developer for backend work, or an AI engineer for automation - send a note. I work remotely with clients worldwide.',
 } as const;
 
 export const faqContent = {
@@ -122,7 +122,7 @@ export const faqContent = {
     {
       question: 'Do you build AI and machine learning features, or only traditional web development?',
       answer:
-        'Both. I ship standard web development and add AI where it earns its keep — resume screening, semantic search, document workflows, and LLM assistants connected to your data.',
+        'Both. I ship standard web development and add AI where it earns its keep - resume screening, semantic search, document workflows, and LLM assistants connected to your data.',
     },
     {
       question: 'How does a project usually start?',
@@ -139,5 +139,5 @@ export const faqContent = {
 
 export const footerContent = {
   tagline: 'Full stack development, APIs, and AI automation for growing businesses.',
-  quote: 'I help businesses automate, scale, and grow with solid engineering — not buzzwords.',
+  quote: 'I help businesses automate, scale, and grow with solid engineering - not buzzwords.',
 } as const;

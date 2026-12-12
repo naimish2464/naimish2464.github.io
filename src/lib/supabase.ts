@@ -3,7 +3,7 @@ function getSupabaseConfig() {
   const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
   if (!url || !anonKey) {
-    throw new Error('Form submission is not configured. Please try again later.');
+    throw new Error('Form submission is not configured.');
   }
 
   return { url, anonKey };

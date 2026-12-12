@@ -70,7 +70,7 @@ export default function SEOHead() {
     upsertMeta('property', 'og:image', ogImage);
     upsertMeta('property', 'og:image:width', '1200');
     upsertMeta('property', 'og:image:height', '630');
-    upsertMeta('property', 'og:image:alt', `${siteMeta.author} — ${siteMeta.jobTitle}`);
+    upsertMeta('property', 'og:image:alt', `${siteMeta.author} - ${siteMeta.jobTitle}`);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:type', page.type || 'website');
     upsertMeta('property', 'og:site_name', siteMeta.siteName);
@@ -82,7 +82,7 @@ export default function SEOHead() {
     upsertMeta('name', 'twitter:title', page.title);
     upsertMeta('name', 'twitter:description', page.description);
     upsertMeta('name', 'twitter:image', ogImage);
-    upsertMeta('name', 'twitter:image:alt', `${siteMeta.author} — ${siteMeta.jobTitle}`);
+    upsertMeta('name', 'twitter:image:alt', `${siteMeta.author} - ${siteMeta.jobTitle}`);
   }, [location.pathname]);
 
   return null;

@@ -11,3 +11,9 @@ export const labelClassName =
 
 export const submitButtonClassName =
   'btn-base btn-primary btn-block';
+
+export const invalidFieldClassName = 'border-red-400 focus:border-red-400';
+
+export function fieldClassName(baseClassName: string, hasError: boolean) {
+  return hasError ? `${baseClassName} ${invalidFieldClassName}` : baseClassName;
+}

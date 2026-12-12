@@ -30,11 +30,16 @@ function readCache(): Project[] | null {
     const valid = parsed.projects.filter((p) => p?.url && isValidUrl(p.url));
     if (!valid.length) return null;
 
-    // Bundled asset URLs are content-hashed and change between builds,
-    // so always take image/logo from the current static data.
+    // Cached cards must keep the current curated copy and bundled assets.
+    // Only live logo/url enrichment is allowed to persist between builds.
     return valid.map((cached) => {
       const base = staticProjects.find((p) => p.id === cached.id);
-      return base ? { ...cached, image: base.image, logo: base.logo } : cached;
+      if (!base) return cached;
+      return {
+        ...base,
+        logo: base.logo || cached.logo,
+        url: isValidUrl(cached.url) ? cached.url : base.url,
+      };
     });
   } catch {
     return null;
