@@ -29,7 +29,7 @@ const svg = `
   <text x="100" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Naimish K</text>
   <text x="100" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="500" fill="url(#accent)">Full Stack Developer &amp; AI Engineer</text>
   <text x="100" y="460" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#94a3b8">React · Python · Django · FastAPI · AI Automation</text>
-  <text x="100" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#64748b">nymiss.dev</text>
+  <text x="100" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#64748b">naimish2464.github.io</text>
 </svg>
 `;
 

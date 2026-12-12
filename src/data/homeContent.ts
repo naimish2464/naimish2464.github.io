@@ -5,7 +5,7 @@ export const heroContent = {
     'I build React frontends, Python backends, and AI automation that help founders cut busywork, launch faster, and grow with systems they can trust.',
   primaryCta: 'Book a Free Call',
   secondaryCta: 'See My Work',
-  proofLine: '2+ Years Experience • 15+ Projects • Available Worldwide',
+  proofLine: '4+ Years Experience • 15+ Projects • Available Worldwide',
 } as const;
 
 export const marqueeContent = {
@@ -26,7 +26,7 @@ export const aboutContent = {
   h2Line1: 'Full Stack Developer',
   h2Line2: '& AI Automation Specialist',
   intro:
-    'I am a full stack developer with 2+ years of experience shipping web apps, APIs, and AI-assisted workflows. Most of my work sits at the intersection of React, Python (Django/FastAPI), and practical LLM tooling — the kind that solves a real business problem, not a demo.',
+    'I am a full stack developer with 4+ years of experience shipping web apps, APIs, and AI-assisted workflows. That experience includes freelance software development and professional product work. Most of my work sits at the intersection of React, Python (Django/FastAPI), and practical LLM tooling — the kind that solves a real business problem, not a demo.',
   body:
     'If you need a Django developer for a SaaS backend, a React developer for a customer-facing product, or an AI engineer to automate hiring, ops, or support — that is the work I take on. I stay involved from architecture through deployment so you get something maintainable, not a hand-off surprise.',
   skills: [
@@ -38,8 +38,9 @@ export const aboutContent = {
     'Cloud deployment, monitoring & ongoing maintenance',
   ],
   timeline: [
-    { year: '2025', title: 'AI Engineer & Automation Specialist', company: 'Freelance — AI products & SaaS' },
-    { year: '2024', title: 'Full Stack Developer', company: 'Tech startup — product & platform' },
+    { year: '2025', period: '2025 – Present', title: 'AI Engineer & Automation Specialist', company: 'Freelance — AI products & SaaS' },
+    { year: '2024', period: '2024', title: 'Full Stack Developer', company: 'Professional — tech startup, product & platform' },
+    { year: '2022', period: '2022 – 2023', title: 'Full Stack Developer', company: 'Freelance — web apps, APIs & client projects' },
   ],
 } as const;
 
@@ -108,7 +109,6 @@ export const contactContent = {
   h2Line2: 'Web apps, APIs, or AI automation',
   intro:
     'Whether you need a full stack developer for a new product, a Python developer for backend work, or an AI engineer for automation — send a note. I work remotely with clients worldwide.',
-  rateNote: 'Starting from $8/hr',
 } as const;
 
 export const faqContent = {

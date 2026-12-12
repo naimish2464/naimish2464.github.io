@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# Block soft-404 crawl noise if any
+# Soft-404 and non-canonical paths
 Disallow: /404
 
-Sitemap: https://nymiss.dev/sitemap.xml
+Sitemap: https://naimish2464.github.io/sitemap.xml

@@ -227,7 +227,7 @@ const HomePage = () => {
       </div>
 
       <div className="fixed inset-0 z-[1] opacity-20 pointer-events-none" aria-hidden="true">
-        <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-purple-500/10 to-cyan-500/10 animate-pulse"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-purple-500/10 to-cyan-500/10"></div>
       </div>
 
       <main id="main" className="relative z-10">
@@ -348,10 +348,11 @@ const HomePage = () => {
                   <div className="absolute left-6 top-0 bottom-0 w-0.5 bg-gradient-to-b from-cyan-400 to-purple-400" aria-hidden="true"></div>
                   {aboutContent.timeline.map((item) => (
                     <div key={item.year} className="relative flex items-center space-x-6 pb-8">
-                      <div className="timeline-year">
+                      <div className="timeline-year" aria-hidden="true">
                         {item.year.slice(-2)}
                       </div>
                       <div>
+                        <p className="text-xs uppercase tracking-wider text-slate-400 mb-1">{item.period}</p>
                         <h3 className="font-semibold text-white">{item.title}</h3>
                         <p className="text-cyan-400 text-sm">{item.company}</p>
                       </div>
@@ -652,10 +653,6 @@ const HomePage = () => {
                     <i className="ri-map-pin-line text-cyan-400 text-xl" aria-hidden="true"></i>
                     <span className="text-gray-300">India · Remote worldwide</span>
                   </div>
-                  <div className="flex items-center space-x-4">
-                    <i className="ri-money-dollar-circle-line text-cyan-400 text-xl" aria-hidden="true"></i>
-                    <span className="text-gray-300">{contactContent.rateNote}</span>
-                  </div>
                 </div>
 
                 <div className="flex space-x-4">
@@ -699,10 +696,10 @@ const HomePage = () => {
             <div>
               <p className="font-semibold text-white mb-4 uppercase text-sm tracking-wider">Services</p>
               <div className="space-y-2">
-                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">Website Development</a>
-                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">Web Applications</a>
-                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">AI Automation</a>
-                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">API Integrations</a>
+                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">Business Websites</a>
+                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">Web Apps & SaaS Development</a>
+                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">AI Automation & LLM Solutions</a>
+                <a href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }} className="btn-nav block text-left text-gray-400 hover:text-cyan-400 transition-colors">API Integration</a>
               </div>
             </div>
 

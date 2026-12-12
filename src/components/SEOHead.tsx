@@ -68,6 +68,8 @@ export default function SEOHead() {
     upsertMeta('property', 'og:title', page.title);
     upsertMeta('property', 'og:description', page.description);
     upsertMeta('property', 'og:image', ogImage);
+    upsertMeta('property', 'og:image:width', '1200');
+    upsertMeta('property', 'og:image:height', '630');
     upsertMeta('property', 'og:image:alt', `${siteMeta.author} — ${siteMeta.jobTitle}`);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:type', page.type || 'website');

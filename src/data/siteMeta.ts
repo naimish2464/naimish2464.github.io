@@ -3,7 +3,7 @@ import { profile } from './profile';
 export const siteMeta = {
   title: 'Naimish K | Full Stack Developer, Python & AI Engineer',
   description:
-    'Full stack developer and AI engineer building web apps, Django/FastAPI backends, React frontends, and practical AI automation for startups and growing teams.',
+    'Full stack developer and AI engineer with 4+ years of experience building web apps, Django/FastAPI backends, React frontends, and practical AI automation for startups and growing teams.',
   keywords: [
     'Full Stack Developer',
     'Python Developer',
@@ -22,6 +22,8 @@ export const siteMeta = {
     'Backend Development',
     'Frontend Development',
     'Freelance Developer India',
+    'Freelance Full Stack Developer',
+    'Remote Full Stack Developer',
   ],
   author: profile.name,
   siteName: `${profile.name} Portfolio`,
@@ -31,16 +33,16 @@ export const siteMeta = {
   twitterHandle: '@nymiss',
   jobTitle: 'Full Stack Developer & AI Engineer',
   services: [
-    'Website Development',
-    'Web Applications',
-    'AI Automation',
-    'API Integrations',
+    'Business Websites',
+    'Web Apps & SaaS Development',
+    'AI Automation & LLM Solutions',
+    'API Integration',
   ],
 } as const;
 
 export function getSiteUrl(): string {
   const url = import.meta.env.VITE_SITE_URL?.replace(/\/$/, '');
-  return url || 'https://nymiss.dev';
+  return url || 'https://naimish2464.github.io';
 }
 
 export function getOgImageUrl(): string {

@@ -12,9 +12,10 @@ const SEOSchema = () => {
   const siteUrl = getSiteUrl();
 
   useEffect(() => {
-    document.getElementById(SCHEMA_SCRIPT_ID)?.remove();
+    const existing = document.getElementById(SCHEMA_SCRIPT_ID);
 
     if (location.pathname !== '/' && location.pathname !== '') {
+      existing?.remove();
       return;
     }
 
@@ -98,7 +99,6 @@ const SEOSchema = () => {
           description: siteMeta.description,
           url: siteUrl,
           image: imageUrl,
-          priceRange: '$$',
           areaServed: {
             '@type': 'Place',
             name: 'Worldwide',
@@ -187,14 +187,16 @@ const SEOSchema = () => {
       ],
     };
 
-    const script = document.createElement('script');
+    const script = existing ?? document.createElement('script');
     script.id = SCHEMA_SCRIPT_ID;
     script.type = 'application/ld+json';
     script.textContent = JSON.stringify(schemaData);
-    document.head.appendChild(script);
+    if (!existing) {
+      document.head.appendChild(script);
+    }
 
     return () => {
-      script.remove();
+      // Keep the static index.html JSON-LD in place for non-JS crawlers.
     };
   }, [location.pathname, siteUrl]);
 
